@@ -41,6 +41,7 @@ sb = db["traffic_info"]
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
+        "https://ai-controlled-traffic-light.vercel.app",
         "http://localhost:3000",
         "http://localhost:3001"
     ],
